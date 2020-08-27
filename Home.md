@@ -12,15 +12,13 @@
 
 Browsers enforce strict security permissions to prevent you from reading files out of the local file system. To use or develop CIMDraw locally, you must run a local web server rather than using file://…. Node’s http-server is recommended. To install:
 
-```
-#!bash
+```bash
 npm install -g http-server
 ```
 
 To run:
 
-```
-#!bash
+```bash
 http-server & 
 ```
 
