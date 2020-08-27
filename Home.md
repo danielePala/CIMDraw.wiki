@@ -4,7 +4,7 @@
 
 ## Resources
 
-- [Introduction](https://github.com/danielePala/CIMDraw/src/default/README.md)
+- [Introduction](https://github.com/danielePala/CIMDraw/blob/master/README.md)
 - [Code architecture and API reference](API.md)
 - [Examples](Examples.md)
 
