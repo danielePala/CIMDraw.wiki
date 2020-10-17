@@ -1,6 +1,6 @@
 ### Code architecture
 
-CIMDraw is built using [RiotJS components](https://v3.riotjs.now.sh/) (actually the Riot version used is v3, instead of updating to v4 the long term goal is to switch to vanilla Web Components). There are four basic tags defined (plus other additional ones for additional functions, e.g. topology processing): the main app container, the tree, the diagram and the diagram controls. The structure of the application is shown in the following figure.
+CIMDraw is built using [RiotJS components](https://riot.js.org/). There are four basic tags defined (plus other additional ones for additional functions, e.g. topology processing): the main app container, the tree, the diagram and the diagram controls. The structure of the application is shown in the following figure.
 
 ![components.png](https://bitbucket.org/repo/xqjod4/images/1072370726-components.png) 
 
@@ -11,7 +11,7 @@ All of these components share the same reference to the underlying CIM model, an
 The model is the part of the application which handles the low level details of CIM manipulation and loading, and is composed by different JavaScript source files (not RiotJS components). These files can in principle be used independently from the CIMDraw application, and it is possible that in the future they will be put into a separate repository in order to easily allow their use into different programs. The main model object is the one returned by the cimModel() function, defined in the model.js file. To use this function just import the model.js file and associated dependencies:
 
 ```html
-<script src="https://cdn.jsdelivr.net/npm/riot@3.7/riot.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@riotjs/observable@4.0.4/dist/observable.js"></script>
 <script src="https://d3js.org/d3-collection.v1.min.js"></script>
 <script src="https://d3js.org/d3-dispatch.v1.min.js"></script>
 <script src="https://d3js.org/d3-dsv.v1.min.js"></script>
