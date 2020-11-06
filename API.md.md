@@ -2,7 +2,7 @@
 
 CIMDraw is built using [RiotJS components](https://riot.js.org/). There are four basic tags defined (plus other additional ones for additional functions, e.g. topology processing): the main app container, the tree, the diagram and the diagram controls. The structure of the application is shown in the following figure.
 
-![components.png](https://bitbucket.org/repo/xqjod4/images/1072370726-components.png) 
+![components.png](CIMDraw.png) 
 
 All of these components share the same reference to the underlying CIM model, and communicate via events.
 
