@@ -20,7 +20,7 @@ If you create a diagram in CIMDraw and then inspect the SVG you will see a struc
     <g id="xAxisG" fill="none" font-size="10" font-family="sans-serif" text-anchor="middle"></g>
 </svg>
 ```
-The actual sengle line diagram is under the g container with class "diagram". The other SVG objects are helpers for various diagram features (for the curious, the path and circle are shown when the user is connecting different objects with a mouse click, the brush is used to perform selection of multiple objects with the mouse, the diagram-grid is the background grid of the diagram, the diagram-highlight contains the red lines which are shown dynamically to help the user in aligning the diagram objects, the legend is the one shown in the right part of the diagram and finally the x and y axis provide the coordinates within the diagram).
+The actual single line diagram is under the g container with class "diagram". The other SVG objects are helpers for various diagram features (for the curious, the path and circle are shown when the user is connecting different objects with a mouse click, the brush is used to perform selection of multiple objects with the mouse, the diagram-grid is the background grid of the diagram, the diagram-highlight contains the red lines which are shown dynamically to help the user in aligning the diagram objects, the legend is the one shown in the right part of the diagram and finally the x and y axis provide the coordinates within the diagram).  
 The following figure shows for example the calculations related to the resizing of a two-dimensional object, like a line or a busbar.
 
 ![transform.png](CIMDraw-transform.png) 
