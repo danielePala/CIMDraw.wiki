@@ -7,6 +7,7 @@
 - [Introduction](https://github.com/danielePala/CIMDraw/blob/master/README.md)
 - [Code architecture and API reference](API)
 - [Examples](Examples)
+- [Geometry notes](Geometry)
 
 ## Local usage and development
 
