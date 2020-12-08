@@ -13,8 +13,7 @@ html body cimdraw div.container-fluid div.row div#app-container.app-container.co
 If you create a diagram in CIMDraw and then inspect the SVG you will see a structure like the following
 ```html
 <svg width="1200" height="800" style="border: 1px solid black;">
-    <path stroke-width="1" stroke="black" fill="none"></path>
-    <circle r="3.5" cy="-10" cx="-10" transform="translate(0, 0)"></circle>
+    <g id="diagram-connect"></g>
     <g id="diagram-brush" fill="none" pointer-events="all"></g>
     <g id="diagram-grid" transform="scale(1)"></g>
     <g id="diagram-highlight"></g>
@@ -24,7 +23,7 @@ If you create a diagram in CIMDraw and then inspect the SVG you will see a struc
     <g id="diagram-xAxis" fill="none" font-size="10" font-family="sans-serif" text-anchor="middle"></g>
 </svg>
 ```
-The actual single line diagram is under the g container with id "diagram-main". The other SVG objects are helpers for various diagram features (for the curious, the path and circle are shown when the user is connecting different objects with a mouse click, the diagram-brush is used to perform selection of multiple objects with the mouse, the diagram-grid is the background grid of the diagram, the diagram-highlight contains the red lines which are shown dynamically to help the user in aligning the diagram objects, the diagram-legend is the one shown in the right part of the diagram and finally the x and y axis provide the coordinates within the diagram).  
+The actual single line diagram is under the g container with id "diagram-main". The other SVG objects are helpers for various diagram features (for the curious, the diagram-connect is used when the user is connecting different objects with a mouse click or when drawing a new two-dimensional object, the diagram-brush is used to perform selection of multiple objects with the mouse, the diagram-grid is the background grid of the diagram, the diagram-highlight contains the red lines which are shown dynamically to help the user in aligning the diagram objects, the diagram-legend is the one shown in the right part of the diagram and finally the x and y axis provide the coordinates within the diagram).  
 
 ## Resizing of two-dimesional objects
 
